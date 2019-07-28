@@ -1,2 +1,2 @@
 Welcome to the CryptoScraper wiki!
-![](C:\Users\fintan\Pictures\MainPage.png)
+![Main page](https://imgur.com/a/iLEBQzu)
